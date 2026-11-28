@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termos de Uso – YowlTech</title>
+<meta name="description" content="Termos de Uso do blog YowlTech: regras de uso do site, propriedade intelectual, publicidade, links e responsabilidades.">
+<link rel="icon" href="logoYT.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--noite:#17152F;--noite-2:#201D42;--violeta:#7B54F5;--violeta-fundo:#5B3DC4;--lavanda:#A68CFF;--gelo:#EEEAFF;--laranja:#FF8A3D;--texto:#D9D4F5;--raio:18px;
+--titulo:'Bricolage Grotesque','Trebuchet MS',sans-serif;--corpo:'Figtree','Segoe UI',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--noite);color:var(--texto);font-family:var(--corpo);line-height:1.7;min-height:100vh;display:flex;flex-direction:column}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--laranja);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--titulo);color:var(--gelo);line-height:1.2}
+.wrap{width:min(1120px,92%);margin-inline:auto}
+.coluna{width:min(780px,92%);margin-inline:auto}
+header.topo{position:sticky;top:0;z-index:50;background:rgba(23,21,47,.88);backdrop-filter:blur(10px);border-bottom:1px solid rgba(166,140,255,.18)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.marca{display:flex;align-items:center;gap:10px;font-family:var(--titulo);font-weight:800;font-size:1.35rem;color:var(--gelo)}
+.marca img{width:40px;height:40px;object-fit:contain}
+.marca span{color:var(--laranja)}
+.links{display:flex;gap:6px}
+.links a{padding:8px 14px;border-radius:999px;font-weight:500;transition:background .2s,color .2s}
+.links a:hover{background:var(--violeta);color:#fff}
+main{flex:1}
+.cab{padding:48px 0 10px}
+.migalha{font-size:.92rem;margin-bottom:16px;color:var(--lavanda)}
+.migalha a:hover{color:var(--laranja)}
+.cab h1{font-size:clamp(2rem,5vw,3rem);font-weight:800}
+.atualizado{margin-top:10px;color:var(--lavanda);font-size:.95rem}
+.sumario{margin:26px auto 0;background:var(--noite-2);border:1px solid rgba(166,140,255,.2);border-radius:var(--raio);padding:20px 24px}
+.sumario h2{font-size:1.1rem;margin-bottom:10px}
+.sumario ol{padding-left:1.3em;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:4px 24px}
+.sumario li::marker{color:var(--laranja);font-weight:600}
+.sumario a:hover{color:var(--laranja)}
+.conteudo{padding:30px 0 20px;counter-reset:sec;font-size:1.04rem}
+.conteudo>*+*{margin-top:1em}
+.conteudo h2{counter-increment:sec;font-size:1.5rem;margin-top:2em;scroll-margin-top:90px}
+.conteudo h2::before{content:counter(sec) ". ";color:var(--laranja)}
+.conteudo h3{font-size:1.15rem;margin-top:1.4em}
+.conteudo a{color:var(--laranja);text-decoration:underline;text-underline-offset:3px}
+.conteudo strong{color:var(--gelo)}
+.conteudo ul{padding-left:1.4em}
+.conteudo li+li{margin-top:.4em}
+.conteudo li::marker{color:var(--laranja)}
+.tabela{overflow-x:auto;border:1px solid rgba(166,140,255,.25);border-radius:14px}
+.tabela table{width:100%;border-collapse:collapse;font-size:.93rem;min-width:620px}
+.tabela th,.tabela td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:1px solid rgba(166,140,255,.18)}
+.tabela th{background:var(--noite-2);color:var(--gelo)}
+.tabela tr:last-child td{border-bottom:0}
+.aviso{background:linear-gradient(120deg,var(--violeta-fundo),var(--violeta));color:#fff;border-radius:var(--raio);padding:18px 22px}
+.aviso strong{color:#fff}
+.btn-cookies{display:inline-block;background:var(--laranja);color:#2a1300;font:inherit;font-weight:600;border:0;border-radius:999px;padding:10px 20px;cursor:pointer;transition:transform .2s}
+.btn-cookies:hover{transform:translateY(-2px)}
+mark.preencher{background:rgba(255,138,61,.35);color:#fff;padding:0 5px;border-radius:5px}
+footer{margin-top:50px;padding:30px 0;border-top:1px solid rgba(166,140,255,.18);font-size:.95rem}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+footer .social{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--noite-2);border:1px solid rgba(166,140,255,.3);color:var(--gelo);transition:background .2s,color .2s,transform .2s}
+footer .social:hover{background:var(--laranja);color:#2a1300;transform:translateY(-3px)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.rodape-col{display:grid;gap:4px}
+.rodape-email{color:var(--lavanda);transition:color .2s}
+.rodape-email:hover{color:var(--laranja)}
+.rodape-links{display:flex;flex-wrap:wrap;gap:6px 18px}
+.rodape-links a,.rodape-links button{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(166,140,255,.5);transition:color .2s}
+.rodape-links a:hover,.rodape-links button:hover{color:var(--laranja)}
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="wrap nav">
+    <a href="index.html" class="marca"><img src="logoYT.png" alt=""> Yowl<span>Tech</span></a>
+    <nav class="links" aria-label="Principal">
+      <a href="index.html">Início</a>
+      <a href="buscar.html">Buscar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="cab">
+    <div class="coluna">
+      <p class="migalha"><a href="index.html">Início</a> › Termos de Uso</p>
+      <h1>Termos de Uso</h1>
+      <p class="atualizado">Última atualização: 28 de novembro de 2026</p>
+    </div>
+  </section>
+  <nav class="sumario coluna" id="sumario" aria-label="Sumário" hidden><h2>Neste documento</h2><ol></ol></nav>
+  <article class="conteudo coluna" id="conteudo">
+    <p>Bem-vindo ao YowlTech! Ao acessar ou usar este site, você concorda com estes Termos de Uso. Se não concordar com alguma parte, pedimos que não utilize o site.</p>
+
+    <h2>Sobre o YowlTech</h2>
+    <p>O YowlTech é um blog de conteúdo editorial sobre tecnologia, games e hardware, com artigos, análises, listas, guias e notícias. O acesso é gratuito. Podemos alterar, suspender ou encerrar qualquer parte do site a qualquer momento, sem aviso prévio.</p>
+
+    <h2>Uso do site</h2>
+    <p>Você pode usar o site para fins pessoais e lícitos. É proibido:</p>
+    <ul>
+      <li>tentar acessar áreas restritas, invadir, sobrecarregar ou prejudicar o funcionamento do site;</li>
+      <li>usar robôs ou programas de coleta em massa que causem sobrecarga ou desrespeitem estes termos;</li>
+      <li>inserir ou divulgar códigos maliciosos;</li>
+      <li>usar o site para atividades ilegais ou que violem direitos de terceiros;</li>
+      <li>apresentar o conteúdo do YowlTech como se fosse seu.</li>
+    </ul>
+
+    <h2>Propriedade intelectual</h2>
+    <p>Os textos, o design, o logotipo, o mascote (a coruja), o layout e o código do YowlTech pertencem a nós ou são usados com licença, e são protegidos pela legislação brasileira de direitos autorais (Lei nº 9.610/1998) e de propriedade intelectual.</p>
+    <p>Você pode compartilhar links dos nossos artigos e citar trechos curtos, desde que indique a fonte e coloque um link para a página original. Para reproduzir um conteúdo por inteiro ou usá-lo com fins comerciais, é preciso pedir autorização pelo e-mail <a href="mailto:yowltechadm@gmail.com">yowltechadm@gmail.com</a>.</p>
+    <p>Nomes de jogos, personagens, marcas, logotipos, capas e imagens de empresas, estúdios e fabricantes pertencem aos seus respectivos titulares. Eles aparecem no site com finalidade informativa e editorial, como notícias, análises e críticas, e não indicam parceria, patrocínio ou aprovação, a menos que isso seja dito expressamente. Quando exigido, as imagens de divulgação são creditadas.</p>
+
+    <h2>Natureza das informações</h2>
+    <p>Nos esforçamos para publicar informações corretas, mas datas de lançamento, preços, especificações e disponibilidade de produtos mudam com frequência. Antes de comprar ou tomar uma decisão, confira os dados nas fontes oficiais.</p>
+    <p>Análises, rankings e recomendações refletem a opinião editorial do YowlTech e os critérios descritos em cada artigo. Eles não são aconselhamento profissional ou financeiro e não garantem resultados. Se encontrar algum erro, avise pelo e-mail <a href="mailto:yowltechadm@gmail.com">yowltechadm@gmail.com</a>.</p>
+
+    <h2>Publicidade, links e conteúdo de terceiros</h2>
+    <p>O site exibe anúncios, como os do Google AdSense, e pode conter links para outros sites e vídeos incorporados (por exemplo, do YouTube). No futuro, também pode haver links de afiliados, que serão identificados. Não controlamos os sites e serviços de terceiros e não nos responsabilizamos pelo seu conteúdo, pelos produtos que oferecem nem pelas suas políticas. Ao acessá-los, você o faz por sua conta e risco.</p>
+
+    <h2>Privacidade e cookies</h2>
+    <p>O tratamento de dados pessoais e o uso de cookies estão descritos na nossa <a href="politica_de_privacidade.html">Política de Privacidade</a>. Você pode mudar suas escolhas de cookies a qualquer momento:</p>
+    <p><button type="button" class="btn-cookies" data-abrir-cookies>Preferências de cookies</button></p>
+
+    <h2>Limitação de responsabilidade</h2>
+    <p>O site é oferecido “como está”. Não garantimos que ele ficará disponível sem interrupções ou livre de erros. Na máxima extensão permitida pela lei, o YowlTech não responde por danos decorrentes do uso ou da impossibilidade de uso do site, de decisões tomadas com base no conteúdo publicado ou do conteúdo de terceiros. Nada nestes termos exclui direitos que a lei garante a você, inclusive os previstos no Código de Defesa do Consumidor, quando aplicável.</p>
+
+    <h2>Direitos autorais de terceiros e pedido de remoção</h2>
+    <p>Se você é titular de direitos e acredita que algum conteúdo do site (texto, imagem ou outro material) viola seus direitos, escreva para <a href="mailto:yowltechadm@gmail.com">yowltechadm@gmail.com</a> informando:</p>
+    <ul>
+      <li>seu nome e contato;</li>
+      <li>a descrição da obra e a comprovação de que você é o titular ou o representante;</li>
+      <li>o endereço (URL) da página em que o conteúdo aparece.</li>
+    </ul>
+    <p>Vamos analisar o pedido com rapidez e, se for o caso, corrigir ou remover o conteúdo.</p>
+
+    <h2>Alterações nestes termos</h2>
+    <p>Podemos atualizar estes Termos de Uso quando necessário. A data da última atualização fica no topo da página. Continuar usando o site depois de uma alteração significa que você concorda com a nova versão.</p>
+
+    <h2>Lei aplicável e foro</h2>
+    <p>Estes termos são regidos pelas leis do Brasil. Fica eleito o foro da comarca de São Paulo/SP, ressalvado o direito do consumidor de ajuizar ações no foro do seu domicílio, quando a lei assim garantir.</p>
+
+    <h2>Contato</h2>
+    <p>Dúvidas sobre estes termos? Escreva para <a href="mailto:yowltechadm@gmail.com">yowltechadm@gmail.com</a>.</p>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="rodape-col">
+      <span>© <span id="ano"></span> YowlTech. Todos os direitos reservados.</span>
+      <a class="rodape-email" href="mailto:yowltechadm@gmail.com">yowltechadm@gmail.com</a>
+    </div>
+    <nav class="rodape-links" aria-label="Informações legais">
+      <a href="termos_de_uso.html">Termos de uso</a>
+      <a href="politica_de_privacidade.html">Política de privacidade</a>
+      <button type="button" data-abrir-cookies>Preferências de cookies</button>
+    </nav>
+    <a class="social" href="https://www.instagram.com/yowltech/" aria-label="Instagram da YowlTech" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+    </a>
+  </div>
+</footer>
+
+<script>
+document.getElementById('ano').textContent=new Date().getFullYear();
+/* sumário automático a partir dos títulos */
+(function(){
+  const hs=document.querySelectorAll('#conteudo h2');
+  if(!hs.length)return;
+  const ol=document.querySelector('#sumario ol');
+  hs.forEach((h,i)=>{h.id='s'+(i+1);const li=document.createElement('li'),a=document.createElement('a');a.href='#s'+(i+1);a.textContent=h.textContent;li.appendChild(a);ol.appendChild(li)});
+  document.getElementById('sumario').hidden=false;
+})();
+</script>
+<script src="cookies.js" defer></script>
+</body>
+</html>

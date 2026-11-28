@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7742324699844558"
-     crossorigin="anonymous">
-</script>
+<meta name="google-adsense-account" content="ca-pub-7742324699844558">
+<!-- Anúncios do Google AdSense: só carregam depois que a pessoa aceita os cookies de publicidade (veja cookies.js) -->
+<script type="text/plain" data-cookies="publicidade" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7742324699844558" crossorigin="anonymous"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- EDITE 1/5: título da aba e descrição (aparece no Google) -->
@@ -113,6 +113,14 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
   .conteudo{font-size:1.05rem}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* rodapé: e-mail, termos, privacidade e cookies */
+.rodape-col{display:grid;gap:4px}
+.rodape-email{color:var(--lavanda);transition:color .2s}
+.rodape-email:hover{color:var(--laranja)}
+.rodape-links{display:flex;flex-wrap:wrap;gap:6px 18px}
+.rodape-links a,.rodape-links button{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(166,140,255,.5);transition:color .2s}
+.rodape-links a:hover,.rodape-links button:hover{color:var(--laranja)}
 </style>
 </head>
 <body>
@@ -219,7 +227,15 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
 
 <footer>
   <div class="wrap">
-    <span>© <span id="ano"></span> YowlTech. Todos os direitos reservados.</span>
+    <div class="rodape-col">
+      <span>© <span id="ano"></span> YowlTech. Todos os direitos reservados.</span>
+      <a class="rodape-email" href="mailto:yowltechadm@gmail.com">yowltechadm@gmail.com</a>
+    </div>
+    <nav class="rodape-links" aria-label="Informações legais">
+      <a href="../termos_de_uso.html">Termos de uso</a>
+      <a href="../politica_de_privacidade.html">Política de privacidade</a>
+      <button type="button" data-abrir-cookies>Preferências de cookies</button>
+    </nav>
     <!-- troque o # pelo link do seu Instagram -->
     <a class="social" href="https://www.instagram.com/yowltech/" aria-label="Instagram da YowlTech" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
@@ -258,7 +274,7 @@ if (whatsapp) {
 // Compartilhamento pelo Facebook (se o botão existir)
 const facebook = $('s-face');
 if (facebook) {
-  facebook.href = 'https://www.facebook.com/sharer/sharer.php?u=' + url;
+  facebook.href = 'https://instagram.com/yowltech/?text=' + url;
 }
 
 // Compartilhamento pelo X (se o botão existir)
@@ -302,5 +318,6 @@ function rolar(){
 addEventListener('scroll',rolar,{passive:true});rolar();
 topoBtn.onclick=()=>scrollTo({top:0,behavior:'smooth'});
 </script>
+<script src="../cookies.js" defer></script>
 </body>
 </html>
