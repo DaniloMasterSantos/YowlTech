@@ -6,12 +6,10 @@
 <title>Termos de Uso – YowlTech</title>
 <meta name="description" content="Termos de Uso do blog YowlTech: regras de uso do site, propriedade intelectual, publicidade, links e responsabilidades.">
 <link rel="icon" href="logoYT.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fontes/fontes.css">
 <style>
 :root{--noite:#17152F;--noite-2:#201D42;--violeta:#7B54F5;--violeta-fundo:#5B3DC4;--lavanda:#A68CFF;--gelo:#EEEAFF;--laranja:#FF8A3D;--texto:#D9D4F5;--raio:18px;
---titulo:'Bricolage Grotesque','Trebuchet MS',sans-serif;--corpo:'Figtree','Segoe UI',sans-serif}
+--titulo:'Bricolage Grotesque','Trebuchet MS',sans-serif;--corpo:'Outfit','Segoe UI',sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--noite);color:var(--texto);font-family:var(--corpo);line-height:1.7;min-height:100vh;display:flex;flex-direction:column}
@@ -118,7 +116,18 @@ footer .social:hover{background:var(--laranja);color:#2a1300;transform:translate
     <p>Análises, rankings e recomendações refletem a opinião editorial do YowlTech e os critérios descritos em cada artigo. Eles não são aconselhamento profissional ou financeiro e não garantem resultados. Se encontrar algum erro, avise pelo e-mail <a href="mailto:yowltechadm@gmail.com">yowltechadm@gmail.com</a>.</p>
 
     <h2>Publicidade, links e conteúdo de terceiros</h2>
-    <p>O site exibe anúncios, como os do Google AdSense, e pode conter links para outros sites e vídeos incorporados (por exemplo, do YouTube). No futuro, também pode haver links de afiliados, que serão identificados. Não controlamos os sites e serviços de terceiros e não nos responsabilizamos pelo seu conteúdo, pelos produtos que oferecem nem pelas suas políticas. Ao acessá-los, você o faz por sua conta e risco.</p>
+    <p>O site exibe anúncios, como os do Google AdSense, e pode conter links para outros sites e vídeos incorporados (por exemplo, do YouTube). Não controlamos os sites e serviços de terceiros e não nos responsabilizamos pelo seu conteúdo, pelos produtos que oferecem nem pelas suas políticas. Ao acessá-los, você o faz por sua conta e risco.</p>
+
+    <h2 id="afiliados">Links de afiliados</h2>
+    <p>O YowlTech pode usar links de afiliados em artigos, listas e análises. Quando você clica em um desses links e compra o produto, podemos receber uma comissão da loja ou do programa de afiliados, <strong>sem nenhum custo adicional para você</strong>.</p>
+    <ul>
+      <li><strong>Identificação:</strong> conteúdo com links de afiliados é publicidade e será identificado de forma clara, com um aviso no início do artigo e, quando possível, uma marcação junto ao próprio link. É o que determina o art. 36 do Código de Defesa do Consumidor e o que recomendam as regras de autorregulamentação publicitária (Conar).</li>
+      <li><strong>Independência editorial:</strong> o objetivo das nossas análises e rankings é refletir a nossa opinião honesta. Se um conteúdo for patrocinado ou se o produto tiver sido cedido pela empresa, avisaremos.</li>
+      <li><strong>A compra é com a loja:</strong> o YowlTech não vende produtos nem participa do pagamento, da entrega, da troca, da garantia ou do atendimento. Para esses assuntos, fale com a loja.</li>
+      <li><strong>Preços e disponibilidade:</strong> preço, estoque, frete e promoções são definidos pela loja e mudam a qualquer momento. Os valores que citamos são apenas uma referência. Confira tudo na página da loja antes de comprar.</li>
+      <li><strong>Regras dos programas:</strong> cada programa de afiliados tem regras próprias, e, quando elas exigirem um aviso específico, nós o exibiremos.</li>
+      <li><strong>Cookies e dados:</strong> ao clicar em um link de afiliado, você sai do nosso site. A loja ou a rede de afiliados pode usar cookies para registrar que a visita veio do YowlTech. Veja a <a href="politica_de_privacidade.html">Política de Privacidade</a>.</li>
+    </ul>
 
     <h2>Privacidade e cookies</h2>
     <p>O tratamento de dados pessoais e o uso de cookies estão descritos na nossa <a href="politica_de_privacidade.html">Política de Privacidade</a>. Você pode mudar suas escolhas de cookies a qualquer momento:</p>
@@ -140,7 +149,7 @@ footer .social:hover{background:var(--laranja);color:#2a1300;transform:translate
     <p>Podemos atualizar estes Termos de Uso quando necessário. A data da última atualização fica no topo da página. Continuar usando o site depois de uma alteração significa que você concorda com a nova versão.</p>
 
     <h2>Lei aplicável e foro</h2>
-    <p>Estes termos são regidos pelas leis do Brasil. Fica eleito o foro da comarca de São Paulo/SP, ressalvado o direito do consumidor de ajuizar ações no foro do seu domicílio, quando a lei assim garantir.</p>
+    <p>Estes termos são regidos pelas leis do Brasil. Fica eleito o foro da comarca de <mark class="preencher">[CIDADE/UF]</mark>, ressalvado o direito do consumidor de ajuizar ações no foro do seu domicílio, quando a lei assim garantir.</p>
 
     <h2>Contato</h2>
     <p>Dúvidas sobre estes termos? Escreva para <a href="mailto:yowltechadm@gmail.com">yowltechadm@gmail.com</a>.</p>
@@ -171,7 +180,7 @@ document.getElementById('ano').textContent=new Date().getFullYear();
   const hs=document.querySelectorAll('#conteudo h2');
   if(!hs.length)return;
   const ol=document.querySelector('#sumario ol');
-  hs.forEach((h,i)=>{h.id='s'+(i+1);const li=document.createElement('li'),a=document.createElement('a');a.href='#s'+(i+1);a.textContent=h.textContent;li.appendChild(a);ol.appendChild(li)});
+  hs.forEach((h,i)=>{if(!h.id)h.id='s'+(i+1);const li=document.createElement('li'),a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;li.appendChild(a);ol.appendChild(li)});
   document.getElementById('sumario').hidden=false;
 })();
 </script>

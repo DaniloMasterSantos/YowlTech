@@ -1,0 +1,13 @@
+/* ============================================================
+   FONTES HOSPEDADAS NO PRÓPRIO SITE
+   Em vez de carregar as fontes dos servidores do Google (o que enviaria o
+   IP dos visitantes para lá), os arquivos ficam nesta pasta.
+   - Títulos: Bricolage Grotesque (normal e negrito)
+   - Texto:   Outfit (normal e negrito)
+   Ambas têm licença livre (SIL OFL); os textos das licenças estão nesta pasta.
+   Para trocar uma fonte, substitua os arquivos .woff mantendo os nomes.
+   ============================================================ */
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:400;font-display:swap;src:url('bricolage-grotesque-400.woff') format('woff')}
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:600 800;font-display:swap;src:url('bricolage-grotesque-700.woff') format('woff')}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:400 500;font-display:swap;src:url('outfit-400.woff') format('woff')}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:600 700;font-display:swap;src:url('outfit-700.woff') format('woff')}

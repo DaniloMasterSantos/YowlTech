@@ -10,14 +10,12 @@
 <title>Título do artigo – YowlTech</title>
 <meta name="description" content="Resumo curto do artigo, com até 160 caracteres.">
 <link rel="icon" href="../logoYT.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../fontes/fontes.css">
 <style>
 :root{
   --noite:#17152F;--noite-2:#201D42;--violeta:#7B54F5;--violeta-fundo:#5B3DC4;
   --lavanda:#A68CFF;--gelo:#EEEAFF;--laranja:#FF8A3D;--texto:#D9D4F5;--raio:18px;
-  --titulo:'Bricolage Grotesque','Trebuchet MS',sans-serif;--corpo:'Figtree','Segoe UI',sans-serif;
+  --titulo:'Bricolage Grotesque','Trebuchet MS',sans-serif;--corpo:'Outfit','Segoe UI',sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -121,6 +119,11 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
 .rodape-links{display:flex;flex-wrap:wrap;gap:6px 18px}
 .rodape-links a,.rodape-links button{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(166,140,255,.5);transition:color .2s}
 .rodape-links a:hover,.rodape-links button:hover{color:var(--laranja)}
+
+/* aviso de links de afiliados (publicidade) */
+.afiliados{background:var(--noite-2);border:1px solid var(--laranja);border-left-width:6px;border-radius:var(--raio);padding:14px 20px;font-size:.98rem;color:var(--texto)}
+.afiliados strong{color:var(--laranja)}
+.afiliados a{color:var(--laranja);text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -163,6 +166,18 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
        conforme precisar (parágrafo, subtítulos, listas, citação...).
        ============================================================ -->
   <article class="conteudo coluna" id="conteudo">
+    <!-- ============================================================
+         AVISO DE AFILIADOS (publicidade)
+         Se este artigo tiver links de afiliados, ative o aviso logo abaixo:
+         apague apenas o sinal de abertura de comentário (menor, exclamação e dois
+         hífens) do começo da linha e o sinal de fechamento (dois hífens e maior)
+         do fim dela. Assim o aviso aparece no começo do texto.
+         Nos links de afiliados use sempre:
+         <a href="LINK-DE-AFILIADO" target="_blank" rel="sponsored noopener">texto</a>
+         e, de preferência, escreva (link de afiliado) junto ao texto do link.
+         ============================================================ -->
+    <!-- <div class="afiliados"><strong>Publicidade:</strong> este artigo tem links de afiliados. Se você comprar por eles, o YowlTech pode receber uma comissão, sem custo adicional para você. <a href="../termos_de_uso.html#afiliados">Saiba mais</a>.</div> -->
+
     <p>Este é o parágrafo de abertura. Apresente o assunto em poucas linhas e diga o que o leitor vai aprender. Use <strong>negrito</strong> para destacar o que for mais importante.</p>
 
     <h2>Subtítulo principal</h2>

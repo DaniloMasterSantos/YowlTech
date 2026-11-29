@@ -81,7 +81,7 @@
 
   /* ---------- aparência ---------- */
   const CSS = `
-#yt-ck,#yt-ck-fundo{font-family:'Figtree','Segoe UI',sans-serif;line-height:1.5;color:#D9D4F5}
+#yt-ck,#yt-ck-fundo{font-family:'Outfit','Segoe UI',sans-serif;line-height:1.5;color:#D9D4F5}
 #yt-ck *,#yt-ck-fundo *{box-sizing:border-box}
 #yt-ck{position:fixed;left:20px;bottom:20px;z-index:9998;width:min(590px,calc(100vw - 40px));background:#201D42;border:1px solid rgba(166,140,255,.35);border-radius:18px;padding:22px 24px;box-shadow:0 18px 44px rgba(0,0,0,.5);transform:translateY(30px);opacity:0;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .5s}
 #yt-ck.ver{transform:none;opacity:1}
@@ -171,7 +171,7 @@
       '<label class="yt-sw"><input type="checkbox" checked disabled aria-label="Cookies necessários (sempre ativos)"></label></div>' +
       '<div class="yt-cat"><div><b>Estatísticas</b><small>Ajudam a entender quais artigos são mais lidos, para melhorar o site. No momento não usamos nenhuma ferramenta de estatísticas.</small></div>' +
       '<label class="yt-sw"><input type="checkbox" id="yt-estat"' + (c.estatisticas ? ' checked' : '') + ' aria-label="Cookies de estatísticas"></label></div>' +
-      '<div class="yt-cat"><div><b>Publicidade</b><small>Permitem exibir anúncios do Google AdSense, que podem ser personalizados e medir o desempenho deles.</small></div>' +
+      '<div class="yt-cat"><div><b>Publicidade</b><small>Permitem exibir anúncios do Google AdSense, que podem ser personalizados, e medir o desempenho deles. Scripts de links de afiliados nas páginas, se passarmos a usá-los, também entram aqui.</small></div>' +
       '<label class="yt-sw"><input type="checkbox" id="yt-pub"' + (c.publicidade ? ' checked' : '') + ' aria-label="Cookies de publicidade"></label></div>' +
       '<div class="yt-bt">' +
       '<button type="button" class="yt-ok" data-ck="salvar">Salvar minhas escolhas</button>' +
