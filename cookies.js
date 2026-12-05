@@ -28,7 +28,7 @@
   const VERSAO = 1;                 // aumente se mudar as categorias: todos voltam a ser consultados
   const VALIDADE_DIAS = 365;        // depois disso, a pessoa é consultada de novo
   const ATRASO = 3500;              // milissegundos até o aviso aparecer
-  const ANUNCIOS_SEM_CONSENTIMENTO = false; // true = carrega o AdSense sempre (não recomendado)
+  const ANUNCIOS_SEM_CONSENTIMENTO = true; // true = carrega o AdSense sempre (não recomendado)
 
   /* a página de privacidade fica na mesma pasta deste arquivo */
   const SCRIPT = document.currentScript;
